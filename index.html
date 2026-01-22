@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bandadas - Juego de Cartas</title>
+  <script type="module" crossorigin src="/assets/index-9EtEZhM8.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C4ZTRUE8.css">
+</head>
+<body>
+  <div id="app">
+    <header id="game-header">
+      <h1>Bandadas</h1>
+      <div id="game-status">Cargando...</div>
+    </header>
+
+    <main id="game-container">
+      <aside id="ai-panel" class="player-panel">
+        <h2>IA</h2>
+        <div id="ai-hand" class="hand">
+          <span class="card-count">Cartas: <span id="ai-card-count">0</span></span>
+        </div>
+        <div id="ai-collection" class="collection">
+          <h3>Colección</h3>
+          <div class="collection-grid"></div>
+        </div>
+      </aside>
+
+      <section id="board">
+        <div class="row" data-row="0">
+          <div class="row-left-zone drop-zone" data-side="left"></div>
+          <div class="row-cards"></div>
+          <div class="row-right-zone drop-zone" data-side="right"></div>
+        </div>
+        <div class="row" data-row="1">
+          <div class="row-left-zone drop-zone" data-side="left"></div>
+          <div class="row-cards"></div>
+          <div class="row-right-zone drop-zone" data-side="right"></div>
+        </div>
+        <div class="row" data-row="2">
+          <div class="row-left-zone drop-zone" data-side="left"></div>
+          <div class="row-cards"></div>
+          <div class="row-right-zone drop-zone" data-side="right"></div>
+        </div>
+        <div class="row" data-row="3">
+          <div class="row-left-zone drop-zone" data-side="left"></div>
+          <div class="row-cards"></div>
+          <div class="row-right-zone drop-zone" data-side="right"></div>
+        </div>
+      </section>
+
+      <aside id="player-panel" class="player-panel">
+        <h2>Jugador</h2>
+        <div id="player-hand" class="hand"></div>
+        <div id="player-collection" class="collection">
+          <h3>Colección</h3>
+          <div class="collection-grid"></div>
+        </div>
+      </aside>
+    </main>
+
+    <div id="deck-container">
+      <div id="deck-visual">
+        <div class="deck-cards"></div>
+        <div class="deck-label">Mazo: <span id="deck-count">0</span></div>
+      </div>
+    </div>
+
+    <div id="animation-layer"></div>
+
+    <div id="legend">
+      <h3>Requisitos de Bandadas</h3>
+      <div id="legend-grid"></div>
+    </div>
+
+    <div id="action-panel" class="hidden">
+      <div id="flock-panel" class="hidden">
+        <h3>Formar Bandada</h3>
+        <p id="flock-info"></p>
+        <button id="flock-small">Bandada Pequeña</button>
+        <button id="flock-large">Bandada Grande</button>
+        <button id="flock-skip">Saltar</button>
+      </div>
+    </div>
+
+    <div id="modal" class="hidden">
+      <div id="modal-content">
+        <h2 id="modal-title"></h2>
+        <p id="modal-message"></p>
+        <button id="modal-button">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
