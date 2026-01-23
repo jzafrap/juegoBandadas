@@ -2,7 +2,6 @@ import {
   Card,
   Species,
   Side,
-  GamePhase,
   GameState,
   INITIAL_HAND_SIZE,
   INITIAL_ROW_CARDS,

@@ -1,4 +1,4 @@
-import { Species, Side, SPECIES_DATA } from '../types';
+import { Species, SPECIES_DATA } from '../types';
 import { Game } from '../game/Game';
 import { Board } from '../game/Board';
 import { Player } from '../game/Player';

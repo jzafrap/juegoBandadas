@@ -1,4 +1,4 @@
-import { Card, Species, SPECIES_DATA, GamePhase } from '../types';
+import { Card, Species, SPECIES_DATA } from '../types';
 import { Game } from '../game/Game';
 import { Player } from '../game/Player';
 
@@ -380,10 +380,11 @@ export class Renderer {
         statusText = 'Turno de la IA';
         statusEl.classList.add('ai-thinking');
         break;
-      case 'gameOver':
+      case 'gameOver': {
         const winner = this.game.getWinner();
         statusText = winner?.isAI ? 'La IA ha ganado' : 'Has ganado';
         break;
+      }
     }
 
     if (state.phase !== 'aiTurn') {
